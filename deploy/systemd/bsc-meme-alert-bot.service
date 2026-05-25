@@ -1,0 +1,22 @@
+[Unit]
+Description=BSC Meme Telegram Alert Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/bsc-meme-alert-bot
+Environment=NODE_ENV=production
+EnvironmentFile=/opt/bsc-meme-alert-bot/.env
+ExecStart=/usr/bin/npm start
+Restart=always
+RestartSec=5
+User=bscbot
+Group=bscbot
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/opt/bsc-meme-alert-bot/.data
+
+[Install]
+WantedBy=multi-user.target

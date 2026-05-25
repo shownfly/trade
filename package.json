@@ -1,0 +1,17 @@
+{
+  "name": "bsc-meme-telegram-alert-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram alert bot for BSC meme launches, CZ/Yi He X posts, and early smart-money entries.",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/*.js",
+    "doctor": "node src/doctor.js",
+    "preflight": "sh scripts/preflight.sh",
+    "dry-run": "ALERT_DRY_RUN=true node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
